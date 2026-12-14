@@ -11,7 +11,10 @@ RUN python -m pip install --no-cache-dir --upgrade pip \
         robotframework-seleniumlibrary \
         RESTinstance \
         robotframework-doctestlibrary \
-        pika
+        pika \
+        robotframework-databaselibrary \
+        psycopg2-binary \
+        scipy
 
 VOLUME /tests
 VOLUME /output
